@@ -1,0 +1,23 @@
+artifact_path: /Users/pgauthampai/Documents/LLMOPS/Phising Website Detection Platform/mlruns/1/models/m-346d9d98ff024f4f85eff35d77b3f32e/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.14
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-346d9d98ff024f4f85eff35d77b3f32e
+model_size_bytes: 352798
+model_uuid: m-346d9d98ff024f4f85eff35d77b3f32e
+prompts: null
+run_id: a2023e0decf342648e5e6e00e2061e89
+utc_time_created: '2026-04-19 06:48:10.176998'
